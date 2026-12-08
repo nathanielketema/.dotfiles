@@ -1,8 +1,8 @@
 function fish_user_key_bindings
     fish_vi_key_bindings
 
-    bind --mode default ctrl-f tmux_sessionizer repaint
-    bind --mode insert ctrl-f tmux_sessionizer repaint
+    bind --mode default ctrl-f sessionizer repaint
+    bind --mode insert ctrl-f sessionizer repaint
     bind --mode default ctrl-o tmux_jump repaint
     bind --mode insert ctrl-o tmux_jump repaint
 

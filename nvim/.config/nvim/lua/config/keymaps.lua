@@ -67,8 +67,8 @@ set("n", "<leader>cc", ":cclose<CR>")
 set("n", "<C-n>", ":cnext<CR>")
 set("n", "<C-p>", ":cprevious<CR>")
 
--- Tmux sessionizer
-set("n", "<C-f>", ":terminal tmux_sessionizer<CR>i", { silent = true })
+-- Sessionizer
+set("n", "<C-f>", ":terminal sessionizer<CR>i", { silent = true })
 set("n", "<C-j>", ":terminal tmux_jump<CR>i", { silent = true })
 
 -- LaTeX
@@ -76,7 +76,7 @@ set("n", "<leader>ro", ":!pdflatex '%:.'<CR>:!open '%:r'.pdf<CR>")
 set("n", "<leader>rl", ":!pdflatex '%:.'<CR>")
 set("n", "<leader>rb", ":!biber '%:r'<CR>")
 set("n", "<leader>op", ":!open '%:r'.pdf<CR>")
-set("n", "<leader>os", ":!tmux_sioyek '%:r'.pdf<CR>")
+set("n", "<leader>os", ":!open_sioyek '%:r'.pdf<CR>")
 
 -- Git
 set("n", "<leader>ga", ":!gac<CR>", { desc = "Git add and commit" })

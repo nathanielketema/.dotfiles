@@ -7,6 +7,9 @@ rex.bind("ctrl+a>x", "pane.close")
 rex.bind("ctrl+a>n", "client.tab.next")
 rex.bind("ctrl+a>p", "client.tab.previous")
 rex.bind("ctrl+a>,", "client.tab.rename")
+rex.bind("ctrl+a>f", "pane.float")
+rex.bind("ctrl+a>shift+f", "pane.minimize_floating")
+rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 
 rex.mode("repeat", { exclusive = true })
 rex.bind("ctrl+a>ctrl+r", "client.mode.enter", { name = "repeat" })
@@ -26,7 +29,7 @@ rex.bind("repeat/m", "pane.zoom")
 
 local home = os.getenv("HOME")
 local rex_cli_dir = home .. "/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"
-local sessionizer = home .. "/personal/scripts/zig-out/bin/tmux_sessionizer"
+local sessionizer = home .. "/personal/scripts/zig-out/bin/sessionizer"
 
 rex.action({
   name = "open_directory_session",

@@ -6,8 +6,8 @@ vim.api.nvim_create_autocmd({ "BufNewFile", "BufRead" }, {
 	end,
 })
 
--- Remove [Process exit] after using tmux_sessionizer
+-- Remove [Process exit] after using sessionizer
 vim.api.nvim_create_autocmd("TermClose", {
-	pattern = { "*tmux_sessionizer", "*tmux_jump" },
+	pattern = { "*sessionizer", "*tmux_jump" },
 	command = "bdelete!",
 })

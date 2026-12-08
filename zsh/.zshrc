@@ -44,7 +44,7 @@ function new_latex() {
 
 function sessionizer_widget() {
   zle -I
-  tmux_sessionizer
+  sessionizer
   zle reset-prompt
 }
 zle -N sessionizer_widget
