@@ -6,22 +6,14 @@ set --global --export DOTFILES $HOME/.dotfiles
 set --global --export HOMEBREW_NO_ENV_HINTS 1
 set --global --export C_INCLUDE_PATH /usr/local/include
 set --global --export FZF_CTRL_T_COMMAND "fd --type f"
-
-# Remove greeting
 set --global fish_greeting
 
 fish_add_path $HOME/.cargo/bin
 fish_add_path $HOME/go/bin/
 fish_add_path $HOME/.deno/bin/
-fish_add_path $HOME/personal/scripts/zig-out/bin/
-fish_add_path $HOME/.outfieldr/zig-out/bin # zldr
-fish_add_path $HOME/cloned/zim/zig-out/bin/zim-data/bin/
-fish_add_path $HOME/cloned/zim/zig-out/bin
-fish_add_path $HOME/cloned/zigdown/zig-out/bin
-fish_add_path $HOME/cloned/zignal/zig-out/bin
-fish_add_path $HOME/cloned/hum/zig-out/bin
-fish_add_path $HOME/cloned/zig/build/stage3/bin
-fish_add_path $HOME/cloned/slap/zig-out/bin
+fish_add_path $HOME/prefix/bin/
+fish_add_path $HOME/prefix/bin/zim-data/bin/ # zig
+
 fish_add_path /opt/homebrew/opt/postgresql@16/bin
 fish_add_path /opt/homebrew/opt/curl/bin
 
@@ -40,10 +32,5 @@ abbr pzf "fzf --preview='bat --color=always {}' --bind shift-up:preview-page-up,
 
 alias grep "grep --color=auto"
 
-# BEGIN opam configuration
-# This is useful if you're using opam as it adds:
-#   - the correct directories to the PATH
-#   - auto-completion for the opam binary
-# This section can be safely removed at any time if needed.
+# Opam
 test -r '/Users/nathaniel/.opam/opam-init/init.fish' && source '/Users/nathaniel/.opam/opam-init/init.fish' >/dev/null 2>/dev/null; or true
-# END opam configuration
