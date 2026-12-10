@@ -19,7 +19,6 @@ brew "hyperfine"
 brew "imagemagick" # for image.nvim
 brew "luarocks"
 brew "mpv"
-brew "neovim", args: ["HEAD"]
 brew "ninja"
 brew "node"
 brew "opam"
