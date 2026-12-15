@@ -16,6 +16,7 @@ fish_add_path $HOME/prefix/bin/zim-data/bin/ # zig
 
 fish_add_path /opt/homebrew/opt/postgresql@16/bin
 fish_add_path /opt/homebrew/opt/curl/bin
+fish_add_path /opt/homebrew/opt/imagemagick-full/bin
 
 /opt/homebrew/bin/brew shellenv | source
 fzf --fish | source

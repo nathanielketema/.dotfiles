@@ -2,5 +2,8 @@
   "trustedtaps": [
     "here-leslie-lau/tap",
     "nikitabobko/tap"
+  ],
+  "trustedcasks": [
+    "nikitabobko/tap/aerospace"
   ]
 }

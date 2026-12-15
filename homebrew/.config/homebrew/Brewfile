@@ -16,7 +16,7 @@ brew "git-delta"
 brew "git"
 brew "go"
 brew "hyperfine" 
-brew "imagemagick" # for image.nvim
+brew "imagemagick-full" # for image.nvim
 brew "luarocks"
 brew "mpv"
 brew "ninja"
