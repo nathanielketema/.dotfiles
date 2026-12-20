@@ -115,6 +115,10 @@ return {
 				vim.cmd.vsplit()
 				vim.lsp.buf.definition()
 			end, { desc = "Definition in split" })
+			vim.keymap.set("n", ",,", function()
+				vim.cmd.split()
+				vim.lsp.buf.definition()
+			end, { desc = "Definition in split" })
 		end,
 	},
 }
