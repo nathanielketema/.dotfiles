@@ -16,7 +16,7 @@ return {
 				fzf = {},
 			},
 			pickers = {
-				find_files = { theme = "ivy" },
+				find_files = { theme = "ivy", no_ignore = true },
 				git_files = { theme = "ivy" },
 				live_grep = { theme = "ivy" },
 				command_history = { theme = "ivy" },

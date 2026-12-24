@@ -29,7 +29,7 @@ rex.bind("repeat/m", "pane.zoom")
 
 local home = os.getenv("HOME")
 local rex_cli_dir = home .. "/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"
-local sessionizer = home .. "/personal/scripts/zig-out/bin/sessionizer"
+local sessionizer = home .. "prefix/bin/sessionizer"
 
 rex.action({
   name = "open_directory_session",

@@ -228,7 +228,7 @@ gaps.outer.right =      0
     run = ['layout floating', 'move-node-to-workspace 5']
 
 [[on-window-detected]]
-    if.app-id = 'com.microsoft.teams2'
+    if.app-id = 'com.apple.iBooksX'
     run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
@@ -249,6 +249,10 @@ gaps.outer.right =      0
 
 [[on-window-detected]]
     if.app-id = 'com.microsoft.Excel'
+    run = "move-node-to-workspace 7"
+
+[[on-window-detected]]
+    if.app-id = 'com.microsoft.teams2'
     run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
