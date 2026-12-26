@@ -1,0 +1,5 @@
+vim.api.nvim_create_user_command("Daily", function()
+	local dir = vim.fs.joinpath(vim.uv.os_homedir(), "personal", "notes", "daily")
+	local path = vim.fs.joinpath(dir, os.date("%m_%d_%Y_%a"):lower() .. ".md")
+	vim.cmd.edit(vim.fn.fnameescape(path))
+end, {})
