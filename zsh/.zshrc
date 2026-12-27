@@ -50,14 +50,6 @@ function sessionizer_widget() {
 zle -N sessionizer_widget
 bindkey '^F' sessionizer_widget
 
-function sessionizer_jump_widget() {
-  zle -I
-  tmux_jump
-  zle reset-prompt
-}
-zle -N sessionizer_jump_widget
-bindkey '^O' sessionizer_jump_widget
-
 function y() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
 	yazi "$@" --cwd-file="$tmp"

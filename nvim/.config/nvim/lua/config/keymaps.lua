@@ -69,7 +69,6 @@ set("n", "<C-p>", ":cprevious<CR>")
 
 -- Sessionizer
 set("n", "<C-f>", ":terminal sessionizer<CR>i", { silent = true })
-set("n", "<C-j>", ":terminal tmux_jump<CR>i", { silent = true })
 
 -- LaTeX
 set("n", "<leader>ro", ":!pdflatex '%:.'<CR>:!open '%:r'.pdf<CR>")

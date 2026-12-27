@@ -3,8 +3,6 @@ function fish_user_key_bindings
 
     bind --mode default ctrl-f sessionizer repaint
     bind --mode insert ctrl-f sessionizer repaint
-    bind --mode default ctrl-o tmux_jump repaint
-    bind --mode insert ctrl-o tmux_jump repaint
 
     bind --mode insert ctrl-e edit_command_buffer
     bind --mode default ctrl-e edit_command_buffer
